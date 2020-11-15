@@ -12,7 +12,7 @@ cd catkin_ws/src
 Now clone the custom firmware repo into the current directory:
 
 ```
-git clone --branch tilt_hex https://github.com/keipour/Firmware.git
+git clone --branch tilt-hex-v1.0.0-wind https://github.com/keipour/Firmware.git
 git submodule init
 git submodule update --init --recursive
 ```
